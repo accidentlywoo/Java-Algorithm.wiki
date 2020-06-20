@@ -127,3 +127,23 @@ INSERT, SEARCH, DELETE 중 적어도 하나는 O(n)
 - 각 노드에 하나의 키를 저장
 - 각 노드 v에 대해서 그 노드의 왼쪽 부트리(subtree)에 있는 키들은 key[v]보다 작서나 같고, 오른쪽 부트리에 있는 값은 크거나 같다.
 
+```
+TREE-SEARCH(x, k) //x -> 루트노드, k -> 찾는값
+    if x = NULL or k = key[x]
+        then return x
+    if k < key[x]
+        then return TREE-SEARCH(left[x], k)
+        else return TREE-SEARCH(right[x], k)
+```
+시간복잡도 : O(h), 여기서 h는 트리의 높이
+
+Iterative Version
+```
+ITERATIVE-TREE-SEARCH(x, k)
+    while x != NULL and k != ket[x]
+        do if k < key[x]
+            then x <- left[x]
+            else x <- right[x]
+return x
+```
+시간복잡도 : O(h), 여기서 h는 트리의 높이
