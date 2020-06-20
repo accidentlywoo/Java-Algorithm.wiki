@@ -55,3 +55,12 @@ Complete Binart Tree : leaf노드가 아닌 노드는 모두 차있고, leaf노�
 각 노드에 하나의 데이터 필드와 왼쪽자식(left), 오른쪽 자식(right), 그리고 부모노드(p)의 주소를 저장
 (부모노드의 주소는 반드시 필요한 경우가 아니면 보통 생략 함)
 
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FTWasd%2FbtqE0O0VPTE%2FWpxkCoSHxSd0xpx3yw9xyk%2Fimg.png)
+
+### 이진트리 순회 (traversal)
+- 순회 : 이진 트리의 모든 노드를 방문하는 일
+- 준순위(inorder) 순회
+- 선순위(preorder) 순회
+- 후순위(postorder) 순회
+- 레벨오더(level-order) 순회
+
