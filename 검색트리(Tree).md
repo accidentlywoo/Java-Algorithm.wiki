@@ -82,3 +82,22 @@ x를 루트로 하는 트리를 inorder 순회
 ![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png)
 
 ![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png)
+```
+LEVEL-ORDER-TREE-TRAVELSAL()
+   visit the root;
+   Q <- root;
+   while Q is not empty do
+      v <- dequeue(Q);
+      viit children of v;
+      enqueue children of v into Q;
+   end.
+end.
+```
+
+## 이진검색트리
+ 여러개의 키(key)를 저장
+
+ 다음과 같은 연산들을 지원하는 자료구조
+- INSERT - 새로운 키의 삽입
+
+- SEARCH - 키의 탐색
