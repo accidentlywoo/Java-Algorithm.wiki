@@ -64,3 +64,21 @@ Complete Binart Tree : leaf노드가 아닌 노드는 모두 차있고, leaf노�
 - 후순위(postorder) 순회
 - 레벨오더(level-order) 순회
 
+1. Inorder 순회
+먼저 3등분 해서 recursive하게 탐색 -> 본질적으로 Recursive 하다
+
+![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2Fd4ACmn%2FbtqE1vsRrMY%2FyTdKOEMLP5vdw7YgRqAWA0%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2Fd4ACmn%2FbtqE1vsRrMY%2FyTdKOEMLP5vdw7YgRqAWA0%2Fimg.png)
+
+```
+INORDER-TREE-WALK(x)
+    if x != NULL
+       then INORDER-TREE-WALK(left[x])
+            print ket[x]
+            INORDER-TREE-WALK(left[x])
+```
+x를 루트로 하는 트리를 inorder 순회
+
+시간 복잡도 O(n)
+![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png)
+
+![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2F0ruIN%2FbtqE1qyzMtg%2Fc593gzIl8lwvO8W3Ry4TX1%2Fimg.png)
